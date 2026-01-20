@@ -1,1 +1,17 @@
 /*  your css code here. If applicable */
+#buttons{
+	background-color: #a164df;
+	height: 100vh;
+	display: flex;
+	justify-content: space-evenly;
+	align-items: center;
+}
+
+.btn, .stop{
+	height: 30px;
+	width: 70px;
+	background-color: #723da7;
+	color: white;
+	border-radius: 2px;
+	border: none;
+}
